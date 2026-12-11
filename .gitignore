@@ -1,0 +1,31 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+encrypted-storage/
+backend/encrypted-storage/
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# SecureVault local backups and encrypted data
+securevault_backup*/
+*.enc
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Local secrets and certificates
+*.pem
+*.key
+
+# Temporary code backups
+*.bak

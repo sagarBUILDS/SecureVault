@@ -1,0 +1,6 @@
+{
+  "name": "SecureVault",
+  "description": "Your files. Your keys. Your privacy. Zero-knowledge browser-side AES-256-GCM encrypted file vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
